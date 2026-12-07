@@ -8,7 +8,7 @@ I make **[Вайбкет FM](https://minvaibvet.pp.ua)** — a satirical Ukraini
 - **Generative music** — seven stations composed in real time by rule-based engines on the Web Audio API: weighted harmony with cadences and modulations, melodies that return, two-voice counterpoint without parallel fifths. No samples and no loops.
 - **Apps without a backend** — one static site that also ships as iOS and Android apps (Capacitor, home-screen widgets, over-the-air updates through GitHub Actions) and a desktop app (Electron).
 - **Sync and privacy** — device pairing with a short code, ledgers merged as a CRDT over MQTT, end-to-end encrypted (PBKDF2 → AES-256-GCM). No accounts, no analytics.
-- **Six interface languages** — Ukrainian, English, Dutch, Arabic (right-to-left), Chinese, Russian.
+- **Seven interface languages** — Ukrainian, English, Dutch, Polish, Arabic (right-to-left), Chinese, Russian.
 
 ### How I work
 
