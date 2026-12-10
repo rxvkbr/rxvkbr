@@ -10,7 +10,7 @@ I also run **[Гурток нормопсихолінгвістики](https://r
 
 - **Generative music** — seven stations composed in real time by rule-based engines on the Web Audio API: weighted harmony with cadences and modulations, melodies that return, two-voice counterpoint without parallel fifths. No samples and no loops.
 - **Apps without a backend** — one static site that also ships as iOS and Android apps (Capacitor, home-screen widgets, over-the-air updates through GitHub Actions) and a desktop app (Electron).
-- **Sync and privacy** — device pairing with a short code, ledgers merged as a CRDT over MQTT, end-to-end encrypted (PBKDF2 → AES-256-GCM). No accounts, no analytics.
+- **Sync and privacy** — device pairing with a short code, ledgers merged as a CRDT over MQTT, end-to-end encrypted (PBKDF2 → AES-256-GCM). No accounts and no tracking; anonymous daily counts only: once a day a device sends the date, platform and app version under a random id that changes every day, and a GitHub Action keeps only the totals ([live counts](https://minvaibvet.pp.ua/stats.html)).
 - **Seven interface languages** — Ukrainian, English, Dutch, Polish, Arabic (right-to-left), Chinese, Russian.
 
 ### What I study
