@@ -18,7 +18,7 @@
 **Andrew Amand** · ORCID iD [0009-0002-5211-6462](https://orcid.org/0009-0002-5211-6462)
 Independent researcher in psycholinguistics.
 
-- **Normopsycholinguistics Circle (Гурток нормопсихолінгвістики)** — founder and lecturer, since 2025
+- **[Normopsycholinguistics Circle (Гурток нормопсихолінгвістики)](https://rxvkbr.github.io/hurtok-psycholinguistics/)** — founder and lecturer, since 2025
 - **[«Агонія»](https://velorum-publishing.com.ua/product/tanya-kalytenko-agoniya/) by Tania Kalytenko** — my Ukrainian reading of the original (Velorum Publishing, 2024)
 - **«Agony»** — my British English translation (2026)
 
