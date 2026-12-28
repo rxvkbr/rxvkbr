@@ -13,6 +13,15 @@
 | **Стан справи** · Status | Відкрита · Open |
 | **Канали зв'язку** · Channels | [Усі проєкти](https://rxvkbr.github.io/) · [YouTube](https://www.youtube.com/@andrew_amand) · [ORCID](https://orcid.org/0009-0002-5211-6462) · [LinkedIn](https://www.linkedin.com/in/andrew-amand/) · [X](https://x.com/xvrbrk) · [Instagram](https://www.instagram.com/xvrbrk) · [SoundCloud](https://soundcloud.com/andrew-amand-763655141) |
 
+## Researcher
+
+**Andrew Amand** · ORCID iD [0009-0002-5211-6462](https://orcid.org/0009-0002-5211-6462)
+Independent researcher in psycholinguistics.
+
+- **Normopsycholinguistics Circle (Гурток нормопсихолінгвістики)** — founder and lecturer, since 2025
+- **«Агонія» by Tania Kalytenko** — my Ukrainian reading of the original (Velorum Publishing, 2024)
+- **«Agony»** — my British English translation (2026)
+
 ## Розділ I. Загальні положення · General provisions
 
 **1.1.** Цим файлом засвідчується, що я вивчаю, як люди розмовляють між собою і як вони розмовляють із машиною.<br>*This file certifies that I study how people talk to each other and how they talk to machines.*
