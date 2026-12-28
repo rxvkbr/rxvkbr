@@ -19,7 +19,7 @@
 Independent researcher in psycholinguistics.
 
 - **Normopsycholinguistics Circle (Гурток нормопсихолінгвістики)** — founder and lecturer, since 2025
-- **«Агонія» by Tania Kalytenko** — my Ukrainian reading of the original (Velorum Publishing, 2024)
+- **[«Агонія»](https://velorum-publishing.com.ua/product/tanya-kalytenko-agoniya/) by Tania Kalytenko** — my Ukrainian reading of the original (Velorum Publishing, 2024)
 - **«Agony»** — my British English translation (2026)
 
 ## Розділ I. Загальні положення · General provisions
